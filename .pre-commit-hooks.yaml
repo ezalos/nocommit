@@ -1,0 +1,6 @@
+- id: check-nocommit
+  name: Check for !nocommit
+  entry: check_nocommit.sh
+  language: script
+  files: .*
+  description: Blocks commits if any file contains "!nocommit" keyword
